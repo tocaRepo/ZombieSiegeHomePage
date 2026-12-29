@@ -22,7 +22,7 @@
             font-size: 1.5em;
             margin-top: 20px;
         }
-        p, ul {
+        p, ul, ol {
             font-size: 1em;
             line-height: 1.6;
             color: #d4d4d4;
@@ -43,7 +43,7 @@
     <p>This policy explains how AeolianCodelab and Google handle your data when you use Zombie Base: Tower defence. It also explains how you can manage or delete your data.</p>
 
     <h2>1. Data on your device</h2>
-    <p>The app may save settings and progress on your device so you can pick up where you left off. AeolianCodelab does not keep a copy of these local saves on its own servers.</p>
+    <p>The app may save settings and progress on your device so you can pick up where you left off. AeolianCodelab does not keep a copy of these local saves on its own servers. On Android, signing in to Google Play Games also enables cloud saves on Google’s servers, as explained in section 4.</p>
 
     <h2>2. Advertising</h2>
     <p>We use Google AdMob to show ads. Google’s Mobile Ads SDK automatically collects and shares data to deliver and measure ads, analyse performance and prevent fraud. Depending on your settings and the identifiers available, this can include the following information.</p>
@@ -60,14 +60,25 @@
     <p>Where available, use the app’s privacy options to review or change your choices. You can also manage your advertising ID in Android’s privacy settings.</p>
 
     <h2>4. Google Play Games Services</h2>
-    <p>The app uses Google Play Games Services for features such as achievements and leaderboards. When you sign in, Google may process your player ID, profile name, profile picture, scores and achievements to identify your profile and track your results.</p>
+    <p>The app uses Google Play Games Services for achievements, leaderboards and cloud saves. When you sign in, Google may process your player ID, profile name, profile picture, scores and achievements to identify your profile and track your results.</p>
     <p>Depending on your profile settings, other players may see your profile and results on leaderboards. You can manage profile visibility in your Google Play Games settings.</p>
 
-    <h2>5. How long data is kept and how to delete it</h2>
-    <p>Local saves remain on your device until they are replaced or deleted. To remove them, open Android settings, select this app under <strong>Apps</strong> and choose <strong>Storage → Clear storage</strong>, or uninstall the app. This may permanently erase your progress.</p>
-    <p>Clearing local storage does not delete separate backups or data held by Google. If Android has backed up the app’s data, you can manage those copies in your device’s backup settings. Restoring a backup may bring back deleted data.</p>
-    <p>To delete data for this game from Google Play Games, open your Play Games settings and choose this game under <strong>Delete individual game data</strong>. You can do this without deleting your entire Play Games profile. Clearing the app’s local storage is a separate step.</p>
-    <p>Google’s retention periods depend on the type of data and why it was collected. See <a href="https://policies.google.com/technologies/retention">Google’s retention policy</a> and <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a> for details about storage, sharing and how to request deletion.</p>
+    <p><strong>Cloud saves (progress snapshots).</strong> When you sign in to Google Play Games, including automatic sign-in after a previous login, the app uses Google Play Games Saved Games to send a copy of your saved game state to Google’s servers, associated with the signed-in account. These progress snapshots include game settings and status flags, levels reached, resources and in-game currency, upgrades, tower and hero collections, missions and achievements, shop and reward state, Endless mode progress, and save metadata such as timestamps. They are used to save, restore and synchronise your progress.</p>
+    <p>After successful sign-in, the app reads available current and older cloud saves and compares them with the save on your device. It selects progress using game progress measures, reconciles some progress across saves, and writes the result locally. After a successful cloud read and restoration, it also saves the resulting state back to the current cloud save. The selected save is not necessarily the most recently played one. Cloud saves can let you resume previously saved progress after reinstalling the app or on another device using the same account, subject to sign-in, connectivity and successful synchronisation.</p>
+    <p>Cloud saves are separate from public leaderboard results. Google’s Saved Games service may cache save changes on a device while offline and synchronise them when it reconnects. See <a href="https://developer.android.com/games/pgs/savedgames">Google’s Saved Games documentation</a> for more information.</p>
+
+    <h2 id="data-deletion">5. How long data is kept and how to delete it</h2>
+    <p>Local saves remain on your device until they are replaced or deleted. Google Play Games cloud snapshots are stored separately from local saves and may remain available for restoration until replaced or deleted. Updating the current cloud save does not itself remove an older cloud save. The app does not apply a fixed expiry period to these snapshots.</p>
+    <p>Clearing local storage or uninstalling the app does not delete its Google Play Games cloud saves. Signing in again can restore progress from those saves. Deleting cloud data alone does not clear saves on your devices; retained local progress can be uploaded again during a later successful cloud sync.</p>
+    <p>To remove saved progress from both your devices and Google Play Games:</p>
+    <ol>
+        <li>Stop the game on all devices where you have played it before deleting data, to reduce the risk of another device restoring or uploading an existing save.</li>
+        <li>In Google Play Games settings for the account used with this game, use <strong>Delete individual game data</strong> to select Zombie Base: Tower defence and delete its game data. You can do this without deleting your entire Play Games profile. Follow <a href="https://support.google.com/googleplay/answer/9130646?hl=en">Google’s instructions for deleting Play Games data</a>; menu names and locations may vary. This can also remove achievements and other Play Games progress.</li>
+        <li>Remove local saves on every device where you played the game. In Android settings, select the app under <strong>Apps</strong> and choose <strong>Storage → Clear storage</strong>, or uninstall the app. Clearing the cache alone does not remove saved progress.</li>
+        <li>If Android or another device backup contains the app’s data, manage those copies separately in your backup settings. Restoring an old backup or reopening the game on a device that still has saved progress can bring progress back or create another cloud save.</li>
+    </ol>
+    <p>Deleting saved progress can permanently erase it. If you do not want to use cloud saves, manage automatic sign-in in your <a href="https://support.google.com/googleplay/answer/3129346?hl=en">Google Play Games settings</a> and keep the game signed out. Signing out does not delete existing cloud data.</p>
+    <p>Google controls retention and deletion within its services; deletion may take time and does not necessarily remove separate Google activity records, such as Play History. See <a href="https://policies.google.com/technologies/retention">Google’s retention policy</a> and <a href="https://policies.google.com/privacy">Google’s Privacy Policy</a>. For help with deletion or questions about data handled by AeolianCodelab, use the contact details in section 7.</p>
 
     <h2>6. Changes to this policy</h2>
     <p>We will post updates on this page and revise the date above.</p>
@@ -76,3 +87,4 @@
     <p>For privacy questions or deletion requests, email AeolianCodelab at <a href="mailto:aeoliancodelab@gmail.com">aeoliancodelab@gmail.com</a>. Please include the app’s name so we can help.</p>
 </body>
 </html>
+
